@@ -1,0 +1,7 @@
+.env
+venv/
+paper_cache/
+__pycache__/
+*.pdf
+parsed_paper.md
+.DS_Store

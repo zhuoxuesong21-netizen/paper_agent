@@ -1,0 +1,8 @@
+streamlit
+pymupdf4llm
+langchain-text-splitters
+langchain-core
+langchain-openai
+langgraph
+fastembed
+numpy
